@@ -1,4 +1,8 @@
-# clojure-graalvm-list-issue
+<p align="center"><img src="docs/assets/banner.png" alt="clojure-graalvm-list-issue: A small example of a GraalVM native-image reflection error with java.io.File" width="880"></p>
+<p align="center"><strong>A small example of a GraalVM native-image reflection error with java.io.File</strong></p>
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/clojure-graalvm-list-issue" alt="License"></a> <a href="https://github.com/conao3/clojure-graalvm-list-issue/stargazers"><img src="https://img.shields.io/github/stars/conao3/clojure-graalvm-list-issue?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#problem">Problem</a> | <a href="#reproducing-the-issue">Reproducing the Issue</a> | <a href="#solution">Solution</a> | <a href="#license">License</a></p>
+<h1>clojure-graalvm-list-issue</h1>
 
 A minimal reproduction case demonstrating a reflection issue when using GraalVM native-image with Clojure's `java.io.File` interop.
 
